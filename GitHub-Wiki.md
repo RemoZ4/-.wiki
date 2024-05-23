@@ -1,7 +1,11 @@
-# ls Command
-
-`ls` е команда, използвана за изброяване на файлове и директории.
-
-## Синтаксис
-```bash
-ls [опции] [файл/път]
+# Commands Index
+- [ls](ls)
+- [chmod](chmod)
+- [chown](chown)
+- [find](find)
+- [grep](grep)
+- [netstat](netstat)
+- [ssh](ssh)
+- [iptables](iptables)
+- [curl](curl)
+- [openssl](openssl)
