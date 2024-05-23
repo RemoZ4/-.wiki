@@ -8,4 +8,4 @@
 - [ipconfig](ipconfig)
 - [iptables](iptables)
 - [tracert](tracert)
-- [openssl](openssl)
+- [ping](ping)
