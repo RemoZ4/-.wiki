@@ -2,7 +2,7 @@
 - [ls](ls)
 - [chmod](chmod)
 - [cd](cd)
-- [find](find)
+- [mkdir](mkdir)
 - [grep](grep)
 - [netstat](netstat)
 - [ssh](ssh)
