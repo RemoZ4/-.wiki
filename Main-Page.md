@@ -1,7 +1,7 @@
 # Commands Index
 - [ls](ls)
 - [chmod](chmod)
-- [chown](chown)
+- [cd](cd)
 - [find](find)
 - [grep](grep)
 - [netstat](netstat)
