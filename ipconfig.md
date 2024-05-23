@@ -1,5 +1,5 @@
 
-### Страница 5: Команда ipconfig
+### Страница 7: Команда ipconfig
 ```markdown
 # Команда ipconfig
 
