@@ -1,5 +1,5 @@
 
-### 2. **chmod**
+### Страница 3. **chmod**
 
 ```markdown
 # chmod Command
