@@ -5,7 +5,7 @@
 - [mkdir](mkdir)
 - [rm](rm)
 - [netstat](netstat)
-- [ssh](ssh)
+- [ipconfig](ipconfig)
 - [iptables](iptables)
 - [curl](curl)
 - [openssl](openssl)
