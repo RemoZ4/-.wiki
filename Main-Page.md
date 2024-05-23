@@ -7,5 +7,5 @@
 - [netstat](netstat)
 - [ipconfig](ipconfig)
 - [iptables](iptables)
-- [curl](curl)
+- [tracert](tracert)
 - [openssl](openssl)
