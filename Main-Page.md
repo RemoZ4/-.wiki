@@ -3,7 +3,7 @@
 - [chmod](chmod)
 - [cd](cd)
 - [mkdir](mkdir)
-- [grep](grep)
+- [rm](rm)
 - [netstat](netstat)
 - [ssh](ssh)
 - [iptables](iptables)
